@@ -1,0 +1,1012 @@
+.character-container2 {
+  position: absolute  ;
+  display: flex;
+  top: 59%; 
+  left: 75%;
+  transform: translate(-50%, -50%);
+}
+.character2 {
+  position: a;
+  height: 2000px;
+  width: 2000px;
+}
+.character2-reflection {
+  position: absolute;
+  top: 13%; 
+  left: 0.5%;
+  transform: scaleY(-1);
+  height: 2000px;
+  width: 2000px;
+  opacity: 0.8;
+  filter: blur(3px) saturate(80%);
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
+}
+
+.hat2 {
+  position: absolute;
+  height: 300px;
+  width: 300px;
+  top: 25%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hatbox2 {
+  position: absolute;
+  height: 15px;
+  width: 15px;
+  background: #000;
+}
+
+/*HAT2*/
+.hatbox2:nth-child(1){ top: 135px; left: 150px; }
+.hatbox2:nth-child(2){ top: 135px; left: 135px; }
+.hatbox2:nth-child(3){ top: 135px; left: 120px; }
+.hatbox2:nth-child(4){ top: 135px; left: 105px; }
+/**/
+.hatbox2:nth-child(5){ top: 150px; left: 165px; }
+.hatbox2:nth-child(6){ top: 150px; left: 150px; }
+.hatbox2:nth-child(7){ top: 150px; left: 135px; }
+.hatbox2:nth-child(8){ top: 150px; left: 120px; }
+.hatbox2:nth-child(9){ top: 150px; left: 105px; }
+.hatbox2:nth-child(10){ top: 150px; left: 90px; }
+.hatbox2:nth-child(11){ top: 150px; left: 75px; }
+/***/
+.hatbox2:nth-child(12){ top: 165px; left: 45px; }
+.hatbox2:nth-child(13){ top: 165px; left: 60px; }
+.hatbox2:nth-child(14){ top: 165px; left: 75px; }
+.hatbox2:nth-child(15){ top: 165px; left: 90px; }
+.hatbox2:nth-child(16){ top: 165px; left: 105px; }
+.hatbox2:nth-child(17){ top: 165px; left: 120px; }
+.hatbox2:nth-child(18){ top: 165px; left: 135px; }
+.hatbox2:nth-child(19){ top: 165px; left: 150px; }
+.hatbox2:nth-child(20){ top: 165px; left: 165px; }
+.hatbox2:nth-child(21){ top: 165px; left: 180px; }
+.hatbox2:nth-child(22){ top: 165px; left: 185px; }
+/****/
+.hatbox2:nth-child(23){ top: 180px; left: 210px; }
+.hatbox2:nth-child(24){ top: 180px; left: 195px; }
+.hatbox2:nth-child(25){ top: 180px; left: 180px; }
+.hatbox2:nth-child(26){ top: 180px; left: 165px; }
+.hatbox2:nth-child(27){ top: 180px; left: 150px; }
+.hatbox2:nth-child(28){ top: 180px; left: 135px; }
+.hatbox2:nth-child(29){ top: 180px; left: 120px; }
+.hatbox2:nth-child(30){ top: 180px; left: 105px; }
+.hatbox2:nth-child(31){ top: 180px; left: 90px; }
+.hatbox2:nth-child(32){ top: 180px; left: 75px; }
+.hatbox2:nth-child(33){ top: 180px; left: 60px; }
+.hatbox2:nth-child(34){ top: 180px; left: 45px; }
+.hatbox2:nth-child(35){ top: 180px; left: 30px; }
+.hatbox2:nth-child(36){ top: 180px; left: 15px; }
+.hatbox2:nth-child(37){ top: 180px; left: 225px; } 
+.hatbox2:nth-child(38){ top: 180px; left: 240px; }
+/*HEAD 2*/
+.head2 {
+  position: absolute;
+  height: 300px;
+  width: 300px;
+  top: 27.5%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.headbox2 {
+  position: absolute;
+  height: 15px;
+  width: 15px;
+  background: #000;
+}
+
+.headbox2:nth-child(1){ top: 145px; left: 165px; }
+.headbox2:nth-child(2){ top: 145px; left: 150px; }
+.headbox2:nth-child(3){ top: 145px; left: 135px; }
+.headbox2:nth-child(4){ top: 145px; left: 120px; }
+.headbox2:nth-child(5){ top: 145px; left: 105px; }
+.headbox2:nth-child(6){ top: 145px; left: 90px; }
+/**/
+.headbox2:nth-child(7){ top: 160px; left: 90px; }
+.headbox2:nth-child(8){ background: #fff; top: 160px; left: 105px; }
+.headbox2:nth-child(9){ top: 160px; left: 120px; }
+.headbox2:nth-child(10){ top: 160px; left: 135px; }
+.headbox2:nth-child(11){ top: 160px; left: 150px; }
+.headbox2:nth-child(12){ top: 160px; left: 165px; }
+/***/
+.headbox2:nth-child(13){ top: 175px; left: 165px; }
+.headbox2:nth-child(14){ top: 175px; left: 150px;}
+.headbox2:nth-child(15){ top: 175px; left: 135px; }
+.headbox2:nth-child(16){ top: 175px; left: 120px; }
+.headbox2:nth-child(17){ background: #fff; top: 170px; left: 105px; }
+.headbox2:nth-child(18){ top: 175px; left: 90px; }
+/****/
+.headbox2:nth-child(19){ top: 190px; left: 90px; }
+.headbox2:nth-child(20){ top: 190px; left: 105px; }
+.headbox2:nth-child(21){ top: 190px; left: 120px; }
+.headbox2:nth-child(22){ top: 190px; left: 135px; }
+.headbox2:nth-child(23){ top: 190px; left: 150px; }
+.headbox2:nth-child(24){ top: 190px; left: 165px; }
+.headbox2:nth-child(25){ top: 180px; left: 105px; }
+/*****/
+.headbox2:nth-child(26){ top: 205px; left: 90px; }
+.headbox2:nth-child(27){ top: 205px; left: 105px; }
+.headbox2:nth-child(28){ top: 205px; left: 120px; }
+.headbox2:nth-child(29){ top: 205px; left: 135px; }
+.headbox2:nth-child(30){ top: 220px; left: 105px; }
+
+/*CAPE*/
+.cape2 {
+  position: absolute;
+  height: 900px;
+  width: 900px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.capebox2 {
+  position: absolute;
+  height: 15px;
+  width: 15px;
+  background: #230101;
+}
+.capebox2:nth-child(1){ top: 55px; left: 375px; }
+.capebox2:nth-child(2){ top: 55px; left: 450px; }
+.capebox2:nth-child(3){ top: 55px; left: 465px; }
+.capebox2:nth-child(4){ top: 55px; left: 480px; }
+.capebox2:nth-child(5){ top: 55px; left: 480px; }
+/**/
+.capebox2:nth-child(6){ top: 70px; left: 495px; }
+.capebox2:nth-child(7){ top: 70px; left: 480px; }
+.capebox2:nth-child(8){ top: 70px; left: 465px; }
+.capebox2:nth-child(9){ top: 70px; left: 450px; }
+.capebox2:nth-child(10){ top: 70px; left: 435px; }
+.capebox2:nth-child(11){ top: 70px; left: 420px; }
+.capebox2:nth-child(12){ top: 70px; left: 390px; }
+.capebox2:nth-child(13){ top: 70px; left: 375px; }
+.capebox2:nth-child(14){ top: 70px; left: 420px; }
+/***/
+.capebox2:nth-child(15){ top: 85px; left: 360px; }
+.capebox2:nth-child(16){ top: 85px; left: 375px; }
+.capebox2:nth-child(17){ top: 85px; left: 390px; }
+.capebox2:nth-child(18){ top: 85px; left: 405px; }
+.capebox2:nth-child(19){ top: 85px; left: 420px; }
+.capebox2:nth-child(20){ top: 85px; left: 435px; }
+.capebox2:nth-child(21){ top: 85px; left: 450px; }
+.capebox2:nth-child(22){ top: 85px; left: 465px; }
+.capebox2:nth-child(23){ top: 85px; left: 480px; }
+.capebox2:nth-child(24){ top: 85px; left: 495px; }
+.capebox2:nth-child(25){ top: 85px; left: 510px; }
+/****/
+.capebox2:nth-child(26){ top: 100px; left: 510px; }
+.capebox2:nth-child(27){ top: 100px; left: 495px; }
+.capebox2:nth-child(28){ top: 100px; left: 480px; }
+.capebox2:nth-child(29){ top: 100px; left: 465px; }
+.capebox2:nth-child(30){ top: 100px; left: 450px; }
+.capebox2:nth-child(31){ top: 100px; left: 435px; }
+.capebox2:nth-child(32){ top: 100px; left: 420px; }
+.capebox2:nth-child(33){ top: 100px; left: 405px; }
+.capebox2:nth-child(34){ top: 100px; left: 390px; }
+.capebox2:nth-child(35){ top: 100px; left: 375px; }
+.capebox2:nth-child(36){ top: 100px; left: 360px; }
+/*****/
+.capebox2:nth-child(37){ top: 115px; left: 345px; }
+.capebox2:nth-child(38){ top: 115px; left: 360px; }
+.capebox2:nth-child(39){ top: 115px; left: 375px; }
+.capebox2:nth-child(40){ top: 115px; left: 390px; }
+.capebox2:nth-child(41){ top: 115px; left: 405px; }
+.capebox2:nth-child(42){ top: 115px; left: 420px; }
+.capebox2:nth-child(43){ top: 115px; left: 435px; }
+.capebox2:nth-child(44){ top: 115px; left: 450px; }
+.capebox2:nth-child(45){ top: 115px; left: 465px; }
+.capebox2:nth-child(46){ top: 115px; left: 480px; }
+.capebox2:nth-child(47){ top: 115px; left: 495px; }
+.capebox2:nth-child(48){ top: 115px; left: 510px; }
+.capebox2:nth-child(49){ top: 115px; left: 525px; }
+/******/
+.capebox2:nth-child(50){ top: 130px; left: 525px; }
+.capebox2:nth-child(51){ top: 130px; left: 510px; }
+.capebox2:nth-child(52){ top: 130px; left: 495px; }
+.capebox2:nth-child(53){ top: 130px; left: 480px; }
+.capebox2:nth-child(54){ top: 130px; left: 465px; }
+.capebox2:nth-child(55){ top: 130px; left: 450px; }
+.capebox2:nth-child(56){ background: #101010; top: 130px; left: 435px; }
+.capebox2:nth-child(57){ background: #101010; top: 130px; left: 420px; }
+.capebox2:nth-child(58){ top: 130px; left: 405px; }
+.capebox2:nth-child(59){ top: 130px; left: 390px; }
+/********/
+.capebox2:nth-child(60){ top: 145px; left: 525px; }
+.capebox2:nth-child(61){ top: 145px; left: 510px; }
+.capebox2:nth-child(62){ top: 145px; left: 495px; }
+.capebox2:nth-child(63){ top: 145px; left: 480px; }
+.capebox2:nth-child(64){ top: 145px; left: 465px; }
+.capebox2:nth-child(65){ background: #101010; top: 145px; left: 450px; }
+.capebox2:nth-child(66){ background: #101010; top: 145px; left: 435px; }
+.capebox2:nth-child(67){ top: 145px; left: 420px; }
+.capebox2:nth-child(68){ top: 145px; left: 405px; }
+/*********/
+.capebox2:nth-child(69){ top: 160px; left: 540px; }
+.capebox2:nth-child(70){ top: 160px; left: 525px; }
+.capebox2:nth-child(71){ top: 160px; left: 510px; }
+.capebox2:nth-child(72){ top: 160px; left: 495px; }
+.capebox2:nth-child(73){ top: 160px; left: 480px; }
+.capebox2:nth-child(74){ background: #101010; top: 160px; left: 465px; }
+.capebox2:nth-child(75){ background: #101010; top: 160px; left: 450px; }
+.capebox2:nth-child(76){ top: 160px; left: 435px; }
+.capebox2:nth-child(77){ top: 160px; left: 420px; }
+.capebox2:nth-child(78){ top: 160px; left: 405px; }
+/*********=*/
+.capebox2:nth-child(79){ top: 175px; left: 540px; }
+.capebox2:nth-child(80){ top: 175px; left: 525px; }
+.capebox2:nth-child(81){ top: 175px; left: 510px; }
+.capebox2:nth-child(82){ top: 175px; left: 495px; }
+.capebox2:nth-child(83){ top: 175px; left: 480px; }
+.capebox2:nth-child(84){ background: #101010; top: 175px; left: 465px; }
+.capebox2:nth-child(85){ top: 175px; left: 450px; }
+.capebox2:nth-child(86){ top: 175px; left: 435px; }
+.capebox2:nth-child(87){ top: 175px; left: 420px; }
+/*********/
+.capebox2:nth-child(88){ top: 190px; left: 540px; }
+.capebox2:nth-child(89){ top: 190px; left: 525px; }
+.capebox2:nth-child(90){ top: 190px; left: 510px; }
+.capebox2:nth-child(91){ top: 190px; left: 495px; }
+.capebox2:nth-child(92){ background: #101010; top: 190px; left: 480px; }
+.capebox2:nth-child(93){ top: 190px; left: 465px; }
+.capebox2:nth-child(94){ top: 190px; left: 450px; }
+.capebox2:nth-child(95){ top: 190px; left: 435px; }
+.capebox2:nth-child(96){ top: 190px; left: 420px; }
+/********/
+.capebox2:nth-child(97){ top: 205px; left: 555px; }
+.capebox2:nth-child(98){ top: 205px; left: 540px; }
+.capebox2:nth-child(99){ top: 205px; left: 525px; }
+.capebox2:nth-child(100){ top: 205px; left: 510px; }
+.capebox2:nth-child(101){ background: #101010; top: 205px; left: 495px; }
+.capebox2:nth-child(102){ top: 205px; left: 480px; }
+.capebox2:nth-child(103){ top: 205px; left: 465px; }
+.capebox2:nth-child(104){ top: 205px; left: 450px; }
+.capebox2:nth-child(105){ top: 205px; left: 435px; }
+.capebox2:nth-child(106){ top: 205px; left: 420px; }
+/*******/
+.capebox2:nth-child(107){ top: 220px; left: 555px; }
+.capebox2:nth-child(108){ top: 220px; left: 540px; }
+.capebox2:nth-child(109){ top: 220px; left: 525px; }
+.capebox2:nth-child(110){ top: 220px; left: 510px; }
+.capebox2:nth-child(111){ top: 220px; left: 495px; }
+.capebox2:nth-child(112){ top: 220px; left: 480px; }
+.capebox2:nth-child(113){ top: 220px; left: 465px; }
+.capebox2:nth-child(114){ top: 220px; left: 450px; }
+.capebox2:nth-child(115){ top: 220px; left: 435px; }
+/******/
+.capebox2:nth-child(116){ top: 235px; left: 555px; }
+.capebox2:nth-child(117){ top: 235px; left: 540px; }
+.capebox2:nth-child(118){ top: 235px; left: 525px; }
+.capebox2:nth-child(119){ background: #101010; top: 235px; left: 510px; }
+.capebox2:nth-child(120){ top: 235px; left: 495px; }
+.capebox2:nth-child(121){ top: 235px; left: 480px; }
+.capebox2:nth-child(122){ top: 235px; left: 465px; }
+.capebox2:nth-child(123){ top: 235px; left: 450px; }
+.capebox2:nth-child(124){ top: 235px; left: 435px; }
+/*****/
+.capebox2:nth-child(125){ top: 250px; left: 570px; }
+.capebox2:nth-child(126){ top: 250px; left: 555px; }
+.capebox2:nth-child(127){ top: 250px; left: 540px; }
+.capebox2:nth-child(128){ background: #101010; top: 250px; left: 525px; }
+.capebox2:nth-child(129){ top: 250px; left: 510px; }
+.capebox2:nth-child(130){ top: 250px; left: 495px; }
+.capebox2:nth-child(131){ top: 250px; left: 480px; }
+.capebox2:nth-child(132){ top: 250px; left: 465px; }
+.capebox2:nth-child(133){ top: 250px; left: 450px; }
+.capebox2:nth-child(134){ top: 250px; left: 435px; }
+/****/
+.capebox2:nth-child(135){ top: 265px; left: 570px; }
+.capebox2:nth-child(136){ top: 265px; left: 555px; }
+.capebox2:nth-child(137){ top: 265px; left: 540px; }
+.capebox2:nth-child(138){ top: 265px; left: 525px; }
+.capebox2:nth-child(139){ top: 265px; left: 510px; }
+.capebox2:nth-child(140){ top: 265px; left: 495px; }
+.capebox2:nth-child(141){ top: 265px; left: 480px; }
+.capebox2:nth-child(142){ top: 265px; left: 465px; }
+.capebox2:nth-child(143){ top: 265px; left: 450px; }
+/****/
+.capebox2:nth-child(144){ top: 265px; left: 585px; }
+.capebox2:nth-child(145){ top: 265px; left: 570px; }
+.capebox2:nth-child(146){ top: 265px; left: 555px; }
+.capebox2:nth-child(147){ top: 265px; left: 540px; }
+.capebox2:nth-child(148){ top: 265px; left: 525px; }
+.capebox2:nth-child(149){ top: 265px; left: 510px; }
+.capebox2:nth-child(150){ top: 265px; left: 495px; }
+.capebox2:nth-child(151){ top: 265px; left: 480px; }
+.capebox2:nth-child(152){ top: 265px; left: 465px; }
+.capebox2:nth-child(153){ top: 265px; left: 450px; }
+.capebox2:nth-child(154){ top: 265px; left: 435px; }
+/****/
+.capebox2:nth-child(155){ top: 280px; left: 600px; }
+.capebox2:nth-child(156){ top: 280px; left: 585px; }
+.capebox2:nth-child(157){ top: 280px; left: 570px; }
+.capebox2:nth-child(158){ top: 280px; left: 555px; }
+.capebox2:nth-child(159){ top: 280px; left: 540px; }
+.capebox2:nth-child(160){ top: 280px; left: 525px; }
+.capebox2:nth-child(161){ top: 280px; left: 510px; }
+.capebox2:nth-child(162){ top: 280px; left: 495px; }
+.capebox2:nth-child(163){ top: 280px; left: 480px; }
+.capebox2:nth-child(164){ top: 280px; left: 465px; }
+.capebox2:nth-child(165){ top: 280px; left: 450px; }
+/***/
+.capebox2:nth-child(166){ top: 295px; left: 600px; }
+.capebox2:nth-child(167){ top: 295px; left: 585px; }
+.capebox2:nth-child(168){ top: 295px; left: 570px; }
+.capebox2:nth-child(169){ top: 295px; left: 555px; }
+.capebox2:nth-child(170){ top: 295px; left: 540px; }
+.capebox2:nth-child(171){ top: 295px; left: 525px; }
+.capebox2:nth-child(172){ top: 295px; left: 510px; }
+.capebox2:nth-child(173){ top: 295px; left: 495px; }
+.capebox2:nth-child(174){ top: 295px; left: 480px; }
+.capebox2:nth-child(175){ top: 295px; left: 465px; }
+.capebox2:nth-child(176){ top: 295px; left: 450px; }
+/**/
+.capebox2:nth-child(177){ top: 310px; left: 615px; }
+.capebox2:nth-child(178){ top: 310px; left: 600px; }
+.capebox2:nth-child(179){ top: 310px; left: 585px; }
+.capebox2:nth-child(180){ top: 310px; left: 570px; }
+.capebox2:nth-child(181){ top: 310px; left: 555px; }
+.capebox2:nth-child(182){ top: 310px; left: 540px; }
+.capebox2:nth-child(183){ top: 310px; left: 525px; }
+.capebox2:nth-child(184){ top: 310px; left: 510px; }
+.capebox2:nth-child(185){ top: 310px; left: 495px; }
+.capebox2:nth-child(186){ top: 310px; left: 480px; }
+.capebox2:nth-child(187){ top: 310px; left: 465px; }
+.capebox2:nth-child(188){ top: 310px; left: 450px; }
+/*=*/
+.capebox2:nth-child(189){ top: 325px; left: 615px; }
+.capebox2:nth-child(190){ top: 325px; left: 600px; }
+.capebox2:nth-child(191){ top: 325px; left: 585px; }
+.capebox2:nth-child(192){ top: 325px; left: 570px; }
+.capebox2:nth-child(193){ top: 325px; left: 555px; }
+.capebox2:nth-child(194){ top: 325px; left: 540px; }
+.capebox2:nth-child(195){ top: 325px; left: 525px; }
+.capebox2:nth-child(196){ top: 325px; left: 510px; }
+.capebox2:nth-child(197){ top: 325px; left: 495px; }
+.capebox2:nth-child(198){ top: 325px; left: 480px; }
+.capebox2:nth-child(199){ top: 325px; left: 465px; }
+/****/
+.capebox2:nth-child(200){ top: 340px; left: 630px; }
+.capebox2:nth-child(201){ top: 340px; left: 615px; }
+.capebox2:nth-child(202){ top: 340px; left: 600px; }
+.capebox2:nth-child(203){ top: 340px; left: 585px; }
+.capebox2:nth-child(204){ top: 340px; left: 570px; }
+.capebox2:nth-child(205){ top: 340px; left: 555px; }
+.capebox2:nth-child(206){ top: 340px; left: 540px; }
+.capebox2:nth-child(207){ top: 340px; left: 525px; }
+.capebox2:nth-child(208){ top: 340px; left: 510px; }
+.capebox2:nth-child(209){ top: 340px; left: 495px; }
+.capebox2:nth-child(210){ top: 340px; left: 480px; }
+.capebox2:nth-child(211){ top: 340px; left: 465px; }
+/*****/
+.capebox2:nth-child(212){ top: 355px; left: 645px; }
+.capebox2:nth-child(213){ top: 355px; left: 630px; }
+.capebox2:nth-child(214){ top: 355px; left: 615px; }
+.capebox2:nth-child(215){ top: 355px; left: 600px; }
+.capebox2:nth-child(216){ top: 355px; left: 585px; }
+.capebox2:nth-child(217){ top: 355px; left: 570px; }
+.capebox2:nth-child(218){ top: 355px; left: 555px; }
+.capebox2:nth-child(219){ top: 355px; left: 540px; }
+.capebox2:nth-child(220){ top: 355px; left: 525px; }
+.capebox2:nth-child(221){ top: 355px; left: 510px; }
+.capebox2:nth-child(222){ top: 355px; left: 495px; }
+.capebox2:nth-child(223){ top: 355px; left: 480px; }
+.capebox2:nth-child(224){ top: 355px; left: 465px; }
+/******/
+.capebox2:nth-child(225){ top: 370px; left: 645px; }
+.capebox2:nth-child(226){ top: 370px; left: 630px; }
+.capebox2:nth-child(227){ top: 370px; left: 615px; }
+.capebox2:nth-child(228){ top: 370px; left: 600px; }
+.capebox2:nth-child(229){ top: 370px; left: 585px; }
+.capebox2:nth-child(230){ top: 370px; left: 570px; }
+.capebox2:nth-child(231){ top: 370px; left: 555px; }
+.capebox2:nth-child(232){ top: 370px; left: 540px; }
+.capebox2:nth-child(233){ top: 370px; left: 525px; }
+.capebox2:nth-child(234){ top: 370px; left: 510px; }
+.capebox2:nth-child(235){ top: 370px; left: 495px; }
+.capebox2:nth-child(236){ top: 370px; left: 480px; }
+/*******/
+.capebox2:nth-child(237){ top: 370px; left: 660px; }
+.capebox2:nth-child(238){ top: 370px; left: 645px; }
+.capebox2:nth-child(239){ top: 370px; left: 630px; }
+.capebox2:nth-child(240){ top: 370px; left: 615px; }
+.capebox2:nth-child(241){ top: 370px; left: 600px; }
+.capebox2:nth-child(242){ top: 370px; left: 585px; }
+.capebox2:nth-child(243){ top: 370px; left: 570px; }
+.capebox2:nth-child(244){ top: 370px; left: 555px; }
+.capebox2:nth-child(245){ top: 370px; left: 540px; }
+.capebox2:nth-child(246){ top: 370px; left: 525px; }
+.capebox2:nth-child(247){ top: 370px; left: 510px; }
+.capebox2:nth-child(248){ top: 370px; left: 495px; }
+.capebox2:nth-child(249){ top: 370px; left: 480px; }
+/********/
+.capebox2:nth-child(250){ top: 385px; left: 660px; }
+.capebox2:nth-child(251){ top: 385px; left: 645px; }
+.capebox2:nth-child(252){ top: 385px; left: 630px; }
+.capebox2:nth-child(253){ top: 385px; left: 615px; }
+.capebox2:nth-child(254){ top: 385px; left: 600px; }
+.capebox2:nth-child(255){ top: 385px; left: 585px; }
+.capebox2:nth-child(256){ top: 385px; left: 570px; }
+.capebox2:nth-child(257){ top: 385px; left: 555px; }
+.capebox2:nth-child(258){ top: 385px; left: 540px; }
+.capebox2:nth-child(259){ top: 385px; left: 525px; }
+.capebox2:nth-child(260){ top: 385px; left: 510px; }
+.capebox2:nth-child(261){ top: 385px; left: 495px; }
+.capebox2:nth-child(262){ top: 385px; left: 480px; }
+/*********/
+.capebox2:nth-child(263){ top: 400px; left: 675px; }
+.capebox2:nth-child(264){ top: 400px; left: 660px; }
+.capebox2:nth-child(265){ top: 400px; left: 645px; }
+.capebox2:nth-child(266){ top: 400px; left: 630px; }
+.capebox2:nth-child(267){ top: 400px; left: 615px; }
+.capebox2:nth-child(268){ top: 400px; left: 600px; }
+.capebox2:nth-child(269){ top: 400px; left: 585px; }
+.capebox2:nth-child(270){ top: 400px; left: 570px; }
+.capebox2:nth-child(271){ top: 400px; left: 555px; }
+.capebox2:nth-child(272){ top: 400px; left: 540px; }
+.capebox2:nth-child(273){ top: 400px; left: 525px; }
+.capebox2:nth-child(274){ top: 400px; left: 510px; }
+.capebox2:nth-child(275){ top: 400px; left: 495px; }
+/*********=*/
+.capebox2:nth-child(276){ top: 415px; left: 690px; }
+.capebox2:nth-child(277){ top: 415px; left: 675px; }
+.capebox2:nth-child(278){ top: 415px; left: 660px; }
+.capebox2:nth-child(279){ top: 415px; left: 645px; }
+.capebox2:nth-child(280){ top: 415px; left: 630px; }
+.capebox2:nth-child(281){ top: 415px; left: 615px; }
+.capebox2:nth-child(282){ top: 415px; left: 600px; }
+.capebox2:nth-child(283){ top: 415px; left: 585px; }
+.capebox2:nth-child(284){ top: 415px; left: 570px; }
+.capebox2:nth-child(285){ top: 415px; left: 555px; }
+.capebox2:nth-child(286){ top: 415px; left: 540px; }
+.capebox2:nth-child(287){ top: 415px; left: 525px; }
+.capebox2:nth-child(288){ top: 415px; left: 510px; }
+.capebox2:nth-child(289){ top: 415px; left: 495px; }
+/**********/
+.capebox2:nth-child(290){ top: 430px; left: 705px; }
+.capebox2:nth-child(291){ top: 430px; left: 690px; }
+.capebox2:nth-child(292){ top: 430px; left: 675px; }
+.capebox2:nth-child(293){ top: 430px; left: 660px; }
+.capebox2:nth-child(294){ top: 430px; left: 645px; }
+.capebox2:nth-child(295){ top: 430px; left: 630px; }
+.capebox2:nth-child(296){ top: 430px; left: 615px; }
+.capebox2:nth-child(297){ top: 430px; left: 600px; }
+.capebox2:nth-child(298){ top: 430px; left: 585px; }
+.capebox2:nth-child(299){ top: 430px; left: 570px; }
+.capebox2:nth-child(300){ top: 430px; left: 555px; }
+.capebox2:nth-child(301){ top: 430px; left: 540px; }
+.capebox2:nth-child(302){ top: 430px; left: 525px; }
+.capebox2:nth-child(303){ top: 430px; left: 510px; }
+/**********/
+.capebox2:nth-child(304){ top: 445px; left: 720px; }
+.capebox2:nth-child(305){ top: 445px; left: 705px; }
+.capebox2:nth-child(306){ top: 445px; left: 690px; }
+.capebox2:nth-child(307){ top: 445px; left: 675px; }
+.capebox2:nth-child(308){ top: 445px; left: 660px; }
+.capebox2:nth-child(309){ top: 445px; left: 645px; }
+.capebox2:nth-child(310){ top: 445px; left: 630px; }
+.capebox2:nth-child(311){ top: 445px; left: 615px; }
+.capebox2:nth-child(312){ top: 445px; left: 600px; }
+.capebox2:nth-child(313){ top: 445px; left: 585px; }
+.capebox2:nth-child(314){ top: 445px; left: 570px; }
+.capebox2:nth-child(315){ top: 445px; left: 555px; }
+.capebox2:nth-child(316){ top: 445px; left: 540px; }
+.capebox2:nth-child(317){ top: 445px; left: 525px; }
+.capebox2:nth-child(318){ top: 445px; left: 510px; }
+/*********/
+.capebox2:nth-child(319){ top: 460px; left: 735px; }
+.capebox2:nth-child(320){ top: 460px; left: 720px; }
+.capebox2:nth-child(321){ top: 460px; left: 705px; }
+.capebox2:nth-child(322){ top: 460px; left: 690px; }
+.capebox2:nth-child(323){ top: 460px; left: 675px; }
+.capebox2:nth-child(324){ top: 460px; left: 660px; }
+.capebox2:nth-child(325){ top: 460px; left: 645px; }
+.capebox2:nth-child(326){ top: 460px; left: 630px; }
+.capebox2:nth-child(327){ top: 460px; left: 615px; }
+.capebox2:nth-child(328){ top: 460px; left: 600px; }
+.capebox2:nth-child(329){ background: #101010; top: 460px; left: 585px; }
+.capebox2:nth-child(330){ top: 460px; left: 570px; }
+.capebox2:nth-child(331){ top: 460px; left: 555px; }
+.capebox2:nth-child(332){ top: 460px; left: 540px; }
+.capebox2:nth-child(333){ top: 460px; left: 525px; }
+/*********/
+.capebox2:nth-child(334){ top: 475px; left: 765px; }
+.capebox2:nth-child(335){ top: 475px; left: 750px; }
+.capebox2:nth-child(336){ top: 475px; left: 735px; }
+.capebox2:nth-child(337){ top: 475px; left: 720px; }
+.capebox2:nth-child(338){ top: 475px; left: 705px; }
+.capebox2:nth-child(339){ top: 475px; left: 690px; }
+.capebox2:nth-child(340){ top: 475px; left: 675px; }
+.capebox2:nth-child(341){ top: 475px; left: 660px; }
+.capebox2:nth-child(342){ top: 475px; left: 645px; }
+.capebox2:nth-child(343){ top: 475px; left: 630px; }
+.capebox2:nth-child(344){ top: 475px; left: 615px; }
+.capebox2:nth-child(345){ background: #101010; top: 475px; left: 600px; }
+.capebox2:nth-child(346){ background: #101010; top: 475px; left: 585px; }
+.capebox2:nth-child(347){ background: #101010; top: 475px; left: 570px; }
+.capebox2:nth-child(348){ top: 475px; left: 555px; }
+.capebox2:nth-child(349){ top: 475px; left: 540px; }
+/********/
+.capebox2:nth-child(350){ top: 490px; left: 540px; }
+.capebox2:nth-child(351){ background: #101010; top: 490px; left: 555px; }
+.capebox2:nth-child(352){ background: #101010; top: 490px; left: 570px; }
+.capebox2:nth-child(353){ background: #101010; top: 490px; left: 577px; z-index: 2;}
+.capebox2:nth-child(354){ background: #101010; top: 490px; left: 585px; }
+.capebox2:nth-child(355){ background: #101010; top: 490px; left: 600px; }
+.capebox2:nth-child(356){ background: #101010; top: 490px; left: 615px; }
+.capebox2:nth-child(357){ top: 490px; left: 630px; }
+.capebox2:nth-child(358){ top: 490px; left: 645px; }
+.capebox2:nth-child(359){ top: 490px; left: 660px; }
+.capebox2:nth-child(360){ top: 490px; left: 675px; }
+.capebox2:nth-child(361){ top: 490px; left: 690px; }
+.capebox2:nth-child(362){ top: 490px; left: 705px; }
+.capebox2:nth-child(363){ top: 490px; left: 720px; }
+.capebox2:nth-child(364){ top: 490px; left: 735px; }
+/*******/
+.capebox2:nth-child(365){ top: 505px; left: 540px; }
+.capebox2:nth-child(366){ background: #101010; top: 505px; left: 555px; }
+.capebox2:nth-child(367){ background: #101010; top: 505px; left: 570px; }
+.capebox2:nth-child(368){ background: #101010; top: 505px; left: 577px; z-index: 2;}
+.capebox2:nth-child(369){ background: #101010; top: 505px; left: 585px; }
+.capebox2:nth-child(370){ background: #101010; top: 505px; left: 600px; }
+.capebox2:nth-child(371){ background: #101010; top: 505px; left: 615px; }
+.capebox2:nth-child(372){ background: #101010; top: 505px; left: 630px; }
+.capebox2:nth-child(373){ top: 505px; left: 645px; }
+.capebox2:nth-child(374){ top: 505px; left: 660px; }
+.capebox2:nth-child(375){ top: 505px; left: 675px; }
+.capebox2:nth-child(376){ top: 505px; left: 690px; }
+.capebox2:nth-child(377){ top: 505px; left: 705px; }
+.capebox2:nth-child(378){ top: 505px; left: 720px; }
+/******/
+.capebox2:nth-child(379){ top: 520px; left: 555px; }
+.capebox2:nth-child(380){ background: #101010; top: 520px; left: 570px; }
+.capebox2:nth-child(381){ background: #101010; top: 520px; left: 615px; }
+.capebox2:nth-child(382){ background: #101010; top: 520px; left: 630px; }
+.capebox2:nth-child(383){ background: #101010;top: 520px; left: 645px; }
+.capebox2:nth-child(384){ top: 520px; left: 660px; }
+.capebox2:nth-child(385){ top: 520px; left: 675px; }
+.capebox2:nth-child(386){ top: 520px; left: 690px; }
+.capebox2:nth-child(387){ top: 520px; left: 705px; }
+.capebox2:nth-child(388){ top: 520px; left: 720px; }
+/*****/
+.capebox2:nth-child(389){ top: 535px; left: 555px; }
+.capebox2:nth-child(390){ background: #101010; top: 535px; left: 630px; }
+.capebox2:nth-child(391){ background: #101010; top: 535px; left: 645px; }
+.capebox2:nth-child(392){ background: #101010; top: 535px; left: 660px; }
+.capebox2:nth-child(393){ top: 535px; left: 675px; }
+.capebox2:nth-child(394){ top: 535px; left: 690px; }
+.capebox2:nth-child(395){ top: 535px; left: 705px; }
+
+/*BODY2 and LEGS2*/
+.body2 {
+  position: absolute;
+  height: 820px;
+  width: 800px;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.bodybox2 {
+  position: absolute;
+  height: 15px;
+  width: 15px;
+  background: #000;
+}
+
+/*BODY*/
+.bodybox2:nth-child(1){ top: 140px; left: 295px; }
+.bodybox2:nth-child(2){ top: 140px; left: 310px; }
+.bodybox2:nth-child(3){ top: 140px; left: 325px; }
+/**/
+.bodybox2:nth-child(4){ top: 155px; left: 295px; }
+.bodybox2:nth-child(5){ top: 155px; left: 310px; }
+.bodybox2:nth-child(6){ top: 155px; left: 325px; }
+.bodybox2:nth-child(7){ top: 155px; left: 340px; }
+/***/
+.bodybox2:nth-child(8){ top: 170px; left: 295px; }
+.bodybox2:nth-child(9){ top: 170px; left: 310px; }
+.bodybox2:nth-child(10){ top: 170px; left: 325px; }
+.bodybox2:nth-child(11){ top: 170px; left: 340px; }
+/****/
+.bodybox2:nth-child(12){ top: 185px; left: 280px; }
+.bodybox2:nth-child(13){ top: 185px; left: 295px; }
+.bodybox2:nth-child(14){ top: 185px; left: 310px; }
+.bodybox2:nth-child(15){ top: 185px; left: 325px; }
+.bodybox2:nth-child(16){ top: 185px; left: 340px; }
+.bodybox2:nth-child(17){ top: 185px; left: 355px; }
+/*****/
+.bodybox2:nth-child(18){ top: 200px; left: 280px; }
+.bodybox2:nth-child(19){ top: 200px; left: 295px; }
+.bodybox2:nth-child(20){ top: 200px; left: 310px; }
+.bodybox2:nth-child(21){ top: 200px; left: 325px; }
+.bodybox2:nth-child(22){ top: 200px; left: 340px; }
+.bodybox2:nth-child(23){ top: 200px; left: 355px; }
+/******/
+.bodybox2:nth-child(24){ top: 215px; left: 280px; }
+.bodybox2:nth-child(25){ top: 215px; left: 295px; }
+.bodybox2:nth-child(26){ top: 215px; left: 310px; }
+.bodybox2:nth-child(27){ top: 215px; left: 325px; }
+.bodybox2:nth-child(28){ top: 215px; left: 340px; }
+.bodybox2:nth-child(29){ top: 215px; left: 355px; }
+/*******/
+.bodybox2:nth-child(30){ top: 230px; left: 280px; }
+.bodybox2:nth-child(31){ top: 230px; left: 295px; }
+.bodybox2:nth-child(32){ top: 230px; left: 310px; }
+.bodybox2:nth-child(33){ top: 230px; left: 325px; }
+.bodybox2:nth-child(34){ top: 230px; left: 340px; }
+.bodybox2:nth-child(35){ top: 230px; left: 355px; }
+.bodybox2:nth-child(36){ top: 230px; left: 370px; }
+/********/
+.bodybox2:nth-child(37){ top: 245px; left: 265px; }
+.bodybox2:nth-child(38){ top: 245px; left: 280px; }
+.bodybox2:nth-child(39){ top: 245px; left: 295px; }
+.bodybox2:nth-child(40){ top: 245px; left: 310px; }
+.bodybox2:nth-child(41){ top: 245px; left: 325px; }
+.bodybox2:nth-child(42){ top: 245px; left: 340px; }
+.bodybox2:nth-child(43){ top: 245px; left: 355px; }
+.bodybox2:nth-child(44){ top: 245px; left: 370px; }
+/*********/
+.bodybox2:nth-child(45){ top: 260px; left: 265px; }
+.bodybox2:nth-child(46){ top: 260px; left: 280px; }
+.bodybox2:nth-child(47){ top: 260px; left: 295px; }
+.bodybox2:nth-child(48){ top: 260px; left: 310px; }
+.bodybox2:nth-child(49){ top: 260px; left: 325px; }
+.bodybox2:nth-child(50){ top: 260px; left: 340px; }
+.bodybox2:nth-child(51){ top: 260px; left: 355px; }
+.bodybox2:nth-child(52){ top: 260px; left: 370px; }
+/********=*/
+.bodybox2:nth-child(53){ top: 275px; left: 265px; }
+.bodybox2:nth-child(54){ top: 275px; left: 280px; }
+.bodybox2:nth-child(55){ top: 275px; left: 295px; }
+.bodybox2:nth-child(56){ top: 275px; left: 310px; }
+.bodybox2:nth-child(57){ top: 275px; left: 325px; }
+.bodybox2:nth-child(58){ top: 275px; left: 340px; }
+.bodybox2:nth-child(59){ top: 275px; left: 355px; }
+.bodybox2:nth-child(60){ top: 275px; left: 370px; }
+/*********/
+.bodybox2:nth-child(61){ top: 290px; left: 250px; }
+.bodybox2:nth-child(62){ top: 290px; left: 265px; }
+.bodybox2:nth-child(63){ top: 290px; left: 280px; }
+.bodybox2:nth-child(64){ top: 290px; left: 295px; }
+.bodybox2:nth-child(65){ top: 290px; left: 310px; }
+.bodybox2:nth-child(66){ top: 290px; left: 325px; }
+.bodybox2:nth-child(67){ top: 290px; left: 340px; }
+.bodybox2:nth-child(68){ top: 290px; left: 355px; }
+.bodybox2:nth-child(69){ top: 290px; left: 370px; }
+.bodybox2:nth-child(70){ top: 290px; left: 385px; }
+/********/
+.bodybox2:nth-child(71){ top: 305px; left: 250px; }
+.bodybox2:nth-child(72){ top: 305px; left: 265px; }
+.bodybox2:nth-child(73){ top: 305px; left: 280px; }
+.bodybox2:nth-child(74){ top: 305px; left: 295px; }
+.bodybox2:nth-child(75){ top: 305px; left: 310px; }
+.bodybox2:nth-child(76){ top: 305px; left: 325px; }
+.bodybox2:nth-child(77){ top: 305px; left: 340px; }
+.bodybox2:nth-child(78){ top: 305px; left: 355px; }
+.bodybox2:nth-child(79){ top: 305px; left: 370px; }
+.bodybox2:nth-child(80){ top: 305px; left: 385px; }
+/********/
+.bodybox2:nth-child(81){ top: 320px; left: 235px; }
+.bodybox2:nth-child(82){ top: 320px; left: 250px; }
+.bodybox2:nth-child(83){ top: 320px; left: 265px; }
+.bodybox2:nth-child(84){ top: 320px; left: 280px; }
+.bodybox2:nth-child(85){ top: 320px; left: 295px; }
+.bodybox2:nth-child(86){ top: 320px; left: 310px; }
+.bodybox2:nth-child(87){ top: 320px; left: 325px; }
+.bodybox2:nth-child(88){ top: 320px; left: 340px; }
+.bodybox2:nth-child(89){ top: 320px; left: 355px; }
+.bodybox2:nth-child(90){ top: 320px; left: 370px; }
+.bodybox2:nth-child(91){ top: 320px; left: 385px; }
+/********/
+.bodybox2:nth-child(92){ top: 335px; left: 235px; }
+.bodybox2:nth-child(93){ top: 335px; left: 235px; }
+.bodybox2:nth-child(94){ top: 335px; left: 250px; }
+.bodybox2:nth-child(95){ top: 335px; left: 265px; }
+.bodybox2:nth-child(96){ top: 335px; left: 280px; }
+.bodybox2:nth-child(97){ top: 335px; left: 295px; }
+.bodybox2:nth-child(98){ top: 335px; left: 310px; }
+.bodybox2:nth-child(99){ top: 335px; left: 325px; }
+.bodybox2:nth-child(100){ top: 335px; left: 340px; }
+.bodybox2:nth-child(101){ top: 335px; left: 355px; }
+.bodybox2:nth-child(102){ top: 335px; left: 370px; }
+.bodybox2:nth-child(103){ top: 335px; left: 385px; }
+.bodybox2:nth-child(104){ top: 335px; left: 400px; }
+/*******/
+.bodybox2:nth-child(105){ top: 350px; left: 235px; }
+.bodybox2:nth-child(106){ top: 350px; left: 235px; }
+.bodybox2:nth-child(107){ top: 350px; left: 250px; }
+.bodybox2:nth-child(108){ top: 350px; left: 265px; }
+.bodybox2:nth-child(109){ top: 350px; left: 280px; }
+.bodybox2:nth-child(110){ top: 350px; left: 295px; }
+.bodybox2:nth-child(111){ top: 350px; left: 310px; }
+.bodybox2:nth-child(112){ top: 350px; left: 325px; }
+.bodybox2:nth-child(113){ top: 350px; left: 340px; }
+.bodybox2:nth-child(114){ top: 350px; left: 355px; }
+.bodybox2:nth-child(115){ top: 350px; left: 370px; }
+.bodybox2:nth-child(116){ top: 350px; left: 385px; }
+.bodybox2:nth-child(117){ top: 350px; left: 400px; }
+/******/
+.bodybox2:nth-child(118){ top: 365px; left: 235px; }
+.bodybox2:nth-child(119){ top: 365px; left: 235px; }
+.bodybox2:nth-child(120){ top: 365px; left: 250px; }
+.bodybox2:nth-child(121){ top: 365px; left: 265px; }
+.bodybox2:nth-child(122){ top: 365px; left: 280px; }
+.bodybox2:nth-child(123){ top: 365px; left: 295px; }
+.bodybox2:nth-child(124){ top: 365px; left: 310px; }
+.bodybox2:nth-child(125){ top: 365px; left: 325px; }
+.bodybox2:nth-child(126){ top: 365px; left: 340px; }
+.bodybox2:nth-child(127){ top: 365px; left: 355px; }
+.bodybox2:nth-child(128){ top: 365px; left: 370px; }
+.bodybox2:nth-child(129){ top: 365px; left: 385px; }
+.bodybox2:nth-child(130){ top: 365px; left: 400px; }
+/*****/
+.bodybox2:nth-child(131){ top: 380px; left: 250px; }
+.bodybox2:nth-child(132){ top: 380px; left: 265px; }
+.bodybox2:nth-child(133){ top: 380px; left: 280px; }
+.bodybox2:nth-child(134){ top: 380px; left: 295px; }
+.bodybox2:nth-child(135){ top: 380px; left: 310px; }
+.bodybox2:nth-child(136){ top: 380px; left: 325px; }
+.bodybox2:nth-child(137){ top: 380px; left: 340px; }
+.bodybox2:nth-child(138){ top: 380px; left: 355px; }
+.bodybox2:nth-child(139){ top: 380px; left: 370px; }
+.bodybox2:nth-child(140){ top: 380px; left: 385px; }
+.bodybox2:nth-child(141){ top: 380px; left: 400px; }
+.bodybox2:nth-child(142){ top: 380px; left: 415px; }
+/****/
+.bodybox2:nth-child(143){ top: 395px; left: 265px; }
+.bodybox2:nth-child(144){ top: 395px; left: 280px; }
+.bodybox2:nth-child(145){ top: 395px; left: 295px; }
+.bodybox2:nth-child(146){ top: 395px; left: 310px; }
+.bodybox2:nth-child(147){ top: 395px; left: 325px; }
+.bodybox2:nth-child(148){ top: 395px; left: 340px; }
+.bodybox2:nth-child(149){ top: 395px; left: 355px; }
+.bodybox2:nth-child(150){ top: 395px; left: 370px; }
+.bodybox2:nth-child(151){ top: 395px; left: 385px; }
+.bodybox2:nth-child(152){ top: 395px; left: 400px; }
+.bodybox2:nth-child(153){ top: 395px; left: 415px; }
+/***/
+.bodybox2:nth-child(154){ top: 410px; left: 265px; }
+.bodybox2:nth-child(155){ top: 410px; left: 280px; }
+.bodybox2:nth-child(156){ top: 410px; left: 295px; }
+.bodybox2:nth-child(157){ top: 410px; left: 310px; }
+.bodybox2:nth-child(158){ top: 410px; left: 325px; }
+.bodybox2:nth-child(159){ top: 410px; left: 340px; }
+.bodybox2:nth-child(160){ top: 410px; left: 355px; }
+.bodybox2:nth-child(161){ top: 410px; left: 370px; }
+.bodybox2:nth-child(162){ top: 410px; left: 385px; }
+.bodybox2:nth-child(163){ top: 410px; left: 400px; }
+.bodybox2:nth-child(164){ top: 410px; left: 415px; }
+.bodybox2:nth-child(165){ top: 410px; left: 430px; }
+/*=*/
+.bodybox2:nth-child(166){ top: 425px; left: 265px; }
+.bodybox2:nth-child(167){ top: 425px; left: 280px; }
+.bodybox2:nth-child(168){ top: 425px; left: 295px; }
+.bodybox2:nth-child(169){ top: 425px; left: 310px; }
+.bodybox2:nth-child(170){ top: 425px; left: 325px; }
+.bodybox2:nth-child(171){ top: 425px; left: 340px; }
+.bodybox2:nth-child(172){ top: 425px; left: 355px; }
+.bodybox2:nth-child(173){ top: 425px; left: 370px; }
+.bodybox2:nth-child(174){ top: 425px; left: 385px; }
+.bodybox2:nth-child(175){ top: 425px; left: 400px; }
+.bodybox2:nth-child(176){ top: 425px; left: 415px; }
+.bodybox2:nth-child(177){ top: 425px; left: 430px; }
+/***/
+.bodybox2:nth-child(178){ top: 440px; left: 265px; }
+.bodybox2:nth-child(179){ top: 440px; left: 280px; }
+.bodybox2:nth-child(180){ top: 440px; left: 295px; }
+.bodybox2:nth-child(181){ top: 440px; left: 310px; }
+.bodybox2:nth-child(182){ top: 440px; left: 325px; }
+.bodybox2:nth-child(183){ top: 440px; left: 340px; }
+.bodybox2:nth-child(184){ top: 440px; left: 355px; }
+.bodybox2:nth-child(185){ top: 440px; left: 370px; }
+.bodybox2:nth-child(186){ top: 440px; left: 385px; }
+.bodybox2:nth-child(187){ top: 440px; left: 400px; }
+.bodybox2:nth-child(188){ top: 440px; left: 415px; }
+.bodybox2:nth-child(189){ top: 440px; left: 430px; }
+.bodybox2:nth-child(190){ top: 440px; left: 445px; }
+/****/
+.bodybox2:nth-child(191){ top: 455px; left: 265px; }
+.bodybox2:nth-child(192){ top: 455px; left: 280px; }
+.bodybox2:nth-child(193){ top: 455px; left: 295px; }
+.bodybox2:nth-child(194){ top: 455px; left: 310px; }
+.bodybox2:nth-child(195){ top: 455px; left: 325px; }
+.bodybox2:nth-child(196){ top: 455px; left: 340px; }
+.bodybox2:nth-child(197){ top: 455px; left: 355px; }
+.bodybox2:nth-child(198){ top: 455px; left: 370px; }
+.bodybox2:nth-child(199){ top: 455px; left: 385px; }
+.bodybox2:nth-child(200){ top: 455px; left: 400px; }
+.bodybox2:nth-child(201){ top: 455px; left: 415px; }
+.bodybox2:nth-child(202){ top: 455px; left: 430px; }
+.bodybox2:nth-child(203){ top: 455px; left: 445px; }
+/*****/
+.bodybox2:nth-child(204){ top: 470px; left: 265px; }
+.bodybox2:nth-child(205){ top: 470px; left: 280px; }
+.bodybox2:nth-child(206){ top: 470px; left: 295px; }
+.bodybox2:nth-child(207){ top: 470px; left: 310px; }
+.bodybox2:nth-child(208){ top: 470px; left: 325px; }
+.bodybox2:nth-child(209){ top: 470px; left: 340px; }
+.bodybox2:nth-child(210){ top: 470px; left: 355px; }
+.bodybox2:nth-child(211){ top: 470px; left: 370px; }
+.bodybox2:nth-child(212){ top: 470px; left: 385px; }
+.bodybox2:nth-child(213){ top: 470px; left: 400px; }
+.bodybox2:nth-child(214){ top: 470px; left: 415px; }
+.bodybox2:nth-child(215){ top: 470px; left: 430px; }
+.bodybox2:nth-child(216){ top: 470px; left: 445px; }
+.bodybox2:nth-child(217){ top: 470px; left: 460px; }
+/*****/
+.bodybox2:nth-child(218){ top: 485px; left: 265px; }
+.bodybox2:nth-child(219){ top: 485px; left: 280px; }
+.bodybox2:nth-child(220){ top: 485px; left: 295px; }
+.bodybox2:nth-child(221){ top: 485px; left: 310px; }
+.bodybox2:nth-child(222){ top: 485px; left: 325px; }
+.bodybox2:nth-child(223){ top: 485px; left: 340px; }
+.bodybox2:nth-child(224){ top: 485px; left: 355px; }
+.bodybox2:nth-child(225){ top: 485px; left: 400px; }
+.bodybox2:nth-child(226){ top: 485px; left: 415px; }
+.bodybox2:nth-child(227){ top: 485px; left: 430px; }
+.bodybox2:nth-child(228){ top: 485px; left: 445px; }
+.bodybox2:nth-child(229){ top: 485px; left: 460px; }
+.bodybox2:nth-child(230){ top: 485px; left: 475px; }
+/**LEGS**/
+/*****/
+.bodybox2:nth-child(231){ top: 500px; left: 280px; }
+.bodybox2:nth-child(232){ top: 500px; left: 295px; }
+.bodybox2:nth-child(233){ top: 500px; left: 310px; }
+.bodybox2:nth-child(234){ top: 500px; left: 325px; }
+.bodybox2:nth-child(235){ top: 500px; left: 340px; }
+.bodybox2:nth-child(236){ top: 500px; left: 430px; }
+.bodybox2:nth-child(237){ top: 500px; left: 445px; }
+.bodybox2:nth-child(238){ top: 500px; left: 460px; }
+.bodybox2:nth-child(239){ top: 500px; left: 475px; }
+/******/
+.bodybox2:nth-child(240){ top: 515px; left: 280px; }
+.bodybox2:nth-child(241){ top: 515px; left: 295px; }
+.bodybox2:nth-child(242){ top: 515px; left: 310px; }
+.bodybox2:nth-child(243){ top: 515px; left: 325px; }
+.bodybox2:nth-child(244){ top: 515px; left: 340px; }
+.bodybox2:nth-child(245){ top: 515px; left: 445px; }
+.bodybox2:nth-child(246){ top: 515px; left: 460px; }
+.bodybox2:nth-child(247){ top: 515px; left: 475px; }
+/*******/
+.bodybox2:nth-child(248){ top: 530px; left: 280px; }
+.bodybox2:nth-child(249){ top: 530px; left: 295px; }
+.bodybox2:nth-child(250){ top: 530px; left: 310px; }
+.bodybox2:nth-child(251){ top: 530px; left: 325px; }
+.bodybox2:nth-child(252){ top: 530px; left: 340px; }
+.bodybox2:nth-child(253){ top: 530px; left: 445px; }
+.bodybox2:nth-child(254){ top: 530px; left: 460px; }
+.bodybox2:nth-child(255){ top: 530px; left: 475px; }
+.bodybox2:nth-child(256){ top: 530px; left: 490px; }
+/********/
+.bodybox2:nth-child(257){ top: 545px; left: 280px; }
+.bodybox2:nth-child(258){ top: 545px; left: 295px; }
+.bodybox2:nth-child(259){ top: 545px; left: 310px; }
+.bodybox2:nth-child(260){ top: 545px; left: 325px; }
+.bodybox2:nth-child(261){ top: 545px; left: 340px; }
+.bodybox2:nth-child(262){ top: 545px; left: 445px; }
+.bodybox2:nth-child(263){ top: 545px; left: 460px; }
+.bodybox2:nth-child(264){ top: 545px; left: 475px; }
+.bodybox2:nth-child(265){ top: 545px; left: 490px; }
+/*********/
+.bodybox2:nth-child(266){ top: 560px; left: 280px; }
+.bodybox2:nth-child(267){ top: 560px; left: 295px; }
+.bodybox2:nth-child(268){ top: 560px; left: 310px; }
+.bodybox2:nth-child(269){ top: 560px; left: 325px; }
+.bodybox2:nth-child(270){ top: 560px; left: 340px; }
+.bodybox2:nth-child(271){ top: 560px; left: 445px; }
+.bodybox2:nth-child(272){ top: 560px; left: 460px; }
+.bodybox2:nth-child(273){ top: 560px; left: 475px; }
+.bodybox2:nth-child(274){ top: 560px; left: 490px; }
+.bodybox2:nth-child(275){ top: 560px; left: 505px; }
+/********=*/
+.bodybox2:nth-child(276){ top: 575px; left: 280px; }
+.bodybox2:nth-child(277){ top: 575px; left: 295px; }
+.bodybox2:nth-child(278){ top: 575px; left: 310px; }
+.bodybox2:nth-child(279){ top: 575px; left: 325px; }
+.bodybox2:nth-child(280){ top: 575px; left: 340px; }
+.bodybox2:nth-child(281){ top: 575px; left: 445px; }
+.bodybox2:nth-child(282){ top: 575px; left: 460px; }
+.bodybox2:nth-child(283){ top: 575px; left: 475px; }
+.bodybox2:nth-child(284){ top: 575px; left: 490px; }
+.bodybox2:nth-child(285){ top: 575px; left: 505px; }
+/*********/
+.bodybox2:nth-child(286){ top: 590px; left: 265px; }
+.bodybox2:nth-child(287){ top: 590px; left: 280px; }
+.bodybox2:nth-child(288){ top: 590px; left: 295px; }
+.bodybox2:nth-child(289){ top: 590px; left: 310px; }
+.bodybox2:nth-child(290){ top: 590px; left: 325px; }
+.bodybox2:nth-child(291){ top: 590px; left: 340px; }
+.bodybox2:nth-child(292){ top: 590px; left: 445px; }
+.bodybox2:nth-child(293){ top: 590px; left: 460px; }
+.bodybox2:nth-child(294){ top: 590px; left: 475px; }
+.bodybox2:nth-child(295){ top: 590px; left: 490px; }
+.bodybox2:nth-child(296){ top: 590px; left: 505px; }
+/********/
+.bodybox2:nth-child(297){ top: 605px; left: 265px; }
+.bodybox2:nth-child(298){ top: 605px; left: 280px; }
+.bodybox2:nth-child(299){ top: 605px; left: 295px; }
+.bodybox2:nth-child(300){ top: 605px; left: 310px; }
+.bodybox2:nth-child(301){ top: 605px; left: 325px; }
+.bodybox2:nth-child(302){ top: 605px; left: 340px; }
+.bodybox2:nth-child(303){ top: 605px; left: 445px; }
+.bodybox2:nth-child(304){ top: 605px; left: 460px; }
+.bodybox2:nth-child(305){ top: 605px; left: 475px; }
+.bodybox2:nth-child(306){ top: 605px; left: 490px; }
+.bodybox2:nth-child(307){ top: 605px; left: 505px; }
+/*******/
+.bodybox2:nth-child(308){ top: 620px; left: 250px; }
+.bodybox2:nth-child(309){ top: 620px; left: 265px; }
+.bodybox2:nth-child(310){ top: 620px; left: 280px; }
+.bodybox2:nth-child(311){ top: 620px; left: 295px; }
+.bodybox2:nth-child(312){ top: 620px; left: 310px; }
+.bodybox2:nth-child(313){ top: 620px; left: 325px; }
+.bodybox2:nth-child(314){ top: 620px; left: 340px; }
+.bodybox2:nth-child(315){ top: 620px; left: 445px; }
+.bodybox2:nth-child(316){ top: 620px; left: 460px; }
+.bodybox2:nth-child(317){ top: 620px; left: 475px; }
+.bodybox2:nth-child(318){ top: 620px; left: 490px; }
+.bodybox2:nth-child(319){ top: 620px; left: 505px; }
+
+/*SWORD2*/
+.sword2 {
+  position: absolute;
+  height: 600px;
+  width: 900px;
+  top: 45%;
+  left: 48%;
+  transform: translate(-50%, -50%);
+}
+
+.swordbox2 {
+  position: absolute;
+  height: 15px;
+  width: 15px;
+  background: #002644;
+  left: -9999%;
+}
+/*SWORD2*/
+/**||***/
+.swordbox2:nth-child(1){ top: 180px; left: 310px; }
+.swordbox2:nth-child(2){ top: 195px; left: 310px; }
+.swordbox2:nth-child(3){ top: 210px; left: 310px; }
+.swordbox2:nth-child(4){ top: 225px; left: 310px; }
+.swordbox2:nth-child(5){ top: 240px; left: 310px; }
+.swordbox2:nth-child(6){ top: 255px; left: 310px; }
+.swordbox2:nth-child(7){ top: 270px; left: 310px; }
+.swordbox2:nth-child(8){ top: 285px; left: 310px; }
+/**||***/
+.swordbox2:nth-child(9){ top: 180px; left: 295px; }
+.swordbox2:nth-child(10){ top: 195px; left: 295px; }
+.swordbox2:nth-child(11){ top: 210px; left: 295px; }
+.swordbox2:nth-child(12){ top: 225px; left: 295px; }
+.swordbox2:nth-child(13){ top: 240px; left: 295px; }
+.swordbox2:nth-child(14){ top: 255px; left: 295px; }
+.swordbox2:nth-child(15){ top: 270px; left: 295px; }
+.swordbox2:nth-child(16){ top: 285px; left: 295px; }
+/*****/
+.swordbox2:nth-child(17){ top: 225px; left: 280px; }
+.swordbox2:nth-child(18){ top: 225px; left: 265px; }
+.swordbox2:nth-child(19){ top: 225px; left: 250px; }
+.swordbox2:nth-child(20){ top: 225px; left: 235px; }
+.swordbox2:nth-child(21){ top: 225px; left: 220px; }
+.swordbox2:nth-child(22){ top: 225px; left: 205px; }
+/****/
+.swordbox2:nth-child(23){ top: 240px; left: 280px; }
+.swordbox2:nth-child(24){ top: 240px; left: 265px; }
+.swordbox2:nth-child(25){ top: 240px; left: 250px; }
+.swordbox2:nth-child(26){ top: 240px; left: 235px; }
+.swordbox2:nth-child(27){ top: 240px; left: 220px; }
+.swordbox2:nth-child(28){ top: 240px; left: 205px; }
+/**=>**/
+.swordbox2:nth-child(29){ background: #c6c6c6; top: 225px; left: 640px; }
+.swordbox2:nth-child(30){ background: #c6c6c6; top: 225px; left: 655px; }
+.swordbox2:nth-child(31){ background: #c6c6c6; top: 225px; left: 670px; }
+.swordbox2:nth-child(32){ background: #c6c6c6; top: 227.6px; left: 677px; rotate: 45deg; }
+/**/
+.swordbox2:nth-child(34){ background: #c6c6c6; top: 240px; left: 655px; }
+.swordbox2:nth-child(35){ background: #c6c6c6; top: 240px; left: 670px; }
+.swordbox2:nth-child(36){ background: #c6c6c6; top: 237.6px; left: 677px; rotate: 45deg; }
+.swordbox2:nth-child(37){ z-index: -1; background: #c6c6c6; top: 232px; left: 681.8px; rotate: 45deg; }
